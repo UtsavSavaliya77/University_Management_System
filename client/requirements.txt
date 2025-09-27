@@ -1,0 +1,14 @@
+# This file is for documentation only. Use package.json for actual dependency management.
+@heroicons/react
+axios
+bootstrap
+react
+react-dom
+react-router-dom
+
+# Dev dependencies
+@vitejs/plugin-react
+autoprefixer
+postcss
+tailwindcss
+vite 

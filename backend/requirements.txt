@@ -1,0 +1,10 @@
+Django
+djangorestframework
+
+# Utilities
+python-dotenv
+
+# If you use Pillow for images
+# Pillow
+
+# If you use any other packages, add them here 
