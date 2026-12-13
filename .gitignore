@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+backend/venv/
+backend/staticfiles/
+.Python
+
+# Node
+node_modules/
+client/node_modules/
+client/dist/
+
+# Environment & Vercel
+.env
+.env.*
+!.env.example
+.vercel/

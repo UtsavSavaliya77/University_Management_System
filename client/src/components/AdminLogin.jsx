@@ -15,7 +15,7 @@ function AdminLogin() {
     setLoading(true);
     setError('');
     try {
-      const response = await axios.post('http://localhost:8000/api/login/', {
+      const response = await axios.post('/api/login/', {
         email,
         password
       }, {

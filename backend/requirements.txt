@@ -1,10 +1,6 @@
 Django
 djangorestframework
-
-# Utilities
+django-cors-headers
+Pillow
 python-dotenv
-
-# If you use Pillow for images
-# Pillow
-
-# If you use any other packages, add them here 
+psycopg2-binary>=2.9.9
